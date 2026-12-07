@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,70 +6,102 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f7f4">
   <meta name="description" content="Terms of Use for Liasse App.">
+
   <title>Terms of Use — Liasse App</title>
+
   <style>
     :root {
       color-scheme: light;
       --background: #f8f7f4;
-      --surface: #ffffff;
+      --surface: #fff;
       --text: #252923;
       --muted: #777c73;
       --accent: #526b57;
       --accent-light: #edf2ec;
       --border: #e9e8e2;
     }
+
     * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
       min-height: 100vh;
       background: var(--background);
       color: var(--text);
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.7;
+      font-family: Inter, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      line-height: 1.75;
       -webkit-font-smoothing: antialiased;
     }
+
+    a { color: var(--accent); }
+
     .page {
       width: min(100% - 40px, 760px);
       margin: 0 auto;
-      padding: 72px 0 32px;
+      padding: 56px 0 32px;
     }
+
     .header {
       display: flex;
       align-items: center;
       gap: 12px;
-      margin-bottom: 52px;
+      margin-bottom: 48px;
     }
+
     .logo {
       display: grid;
       place-items: center;
       width: 42px;
       height: 42px;
+      flex: 0 0 auto;
       border-radius: 13px;
       background: var(--accent);
       color: white;
       font-size: 21px;
       font-weight: 700;
-      flex: 0 0 auto;
     }
+
     .brand {
       font-size: 17px;
       font-weight: 650;
-      letter-spacing: -0.4px;
+      letter-spacing: -.4px;
     }
+
     .back {
       margin-left: auto;
-      color: var(--accent);
       font-size: 13px;
       font-weight: 650;
       text-decoration: none;
     }
+
     .back:hover { text-decoration: underline; }
+
+    .progress-track {
+      position: fixed;
+      z-index: 10;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: transparent;
+    }
+
+    .progress {
+      width: 0;
+      height: 100%;
+      background: var(--accent);
+    }
+
     article {
       padding: clamp(24px, 5vw, 48px);
       border: 1px solid var(--border);
       border-radius: 18px;
       background: var(--surface);
     }
+
     .eyebrow {
       margin: 0 0 12px;
       color: var(--accent);
@@ -77,38 +110,89 @@
       letter-spacing: 1.5px;
       text-transform: uppercase;
     }
+
     h1 {
       margin: 0 0 12px;
       font-size: clamp(32px, 6vw, 46px);
       line-height: 1.12;
       letter-spacing: -1.8px;
     }
-    .updated { margin: 0 0 38px; color: var(--muted); }
-    h2 {
-      margin: 38px 0 12px;
-      font-size: 19px;
-      line-height: 1.3;
-      letter-spacing: -0.3px;
+
+    .updated {
+      margin: 0 0 32px;
+      color: var(--muted);
+      font-size: 13px;
     }
+
+    .intro {
+      margin-bottom: 32px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    h2 {
+      margin: 36px 0 10px;
+      font-size: 19px;
+      line-height: 1.35;
+      letter-spacing: -.3px;
+    }
+
     p { margin: 10px 0; font-size: 15px; }
+
+    .contact {
+      margin-top: 14px;
+      padding: 18px;
+      border-radius: 12px;
+      background: var(--accent-light);
+    }
+
+    .contact p { margin: 4px 0; }
+
     .footer {
       display: flex;
       justify-content: space-between;
       gap: 16px;
-      margin-top: 76px;
+      margin-top: 48px;
       padding-top: 22px;
       border-top: 1px solid var(--border);
       color: var(--muted);
       font-size: 12px;
     }
+
+    .footer a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .footer a:hover { color: var(--accent); }
+
     @media (max-width: 560px) {
-      .page { width: min(100% - 32px, 760px); padding-top: 36px; }
-      .header { margin-bottom: 36px; }
-      .footer { flex-direction: column; margin-top: 54px; }
+      .page {
+        width: min(100% - 32px, 760px);
+        padding-top: 32px;
+      }
+
+      .header { margin-bottom: 32px; }
+
+      .footer {
+        flex-direction: column;
+        margin-top: 36px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
     }
   </style>
 </head>
+
 <body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress" id="reading-progress"></div>
+  </div>
+
   <main class="page">
     <header class="header">
       <div class="logo" aria-hidden="true">L</div>
@@ -119,41 +203,130 @@
     <article>
       <p class="eyebrow">Legal document</p>
       <h1>Terms of Use</h1>
-      <p class="updated"><strong>Last updated:</strong> [Publication date]</p>
 
-      <h2>1. Acceptance of Terms</h2>
-      <p>By downloading or using Liasse App, you agree to these Terms of Use. If you do not agree, do not use the application.</p>
+      <p class="updated">
+        <strong>Last updated:</strong> [Publication date]
+      </p>
 
-      <h2>2. Use of the Application</h2>
-      <p>Liasse App is provided for personal book-tracking and reading-management purposes. You are responsible for the accuracy of information you add and for maintaining access to your device and local data.</p>
+      <div class="intro">
+        These Terms of Use explain the conditions that apply
+        when you access and use Liasse App. Please read them
+        carefully before using the application.
+      </div>
 
-      <h2>3. Intellectual Property</h2>
-      <p>The application and its original content are owned by the developer and are protected by applicable intellectual property laws. Book data and images obtained through third-party services remain subject to their respective rights and terms.</p>
+      <section>
+        <h2>1. Acceptance of Terms</h2>
+        <p>
+          By downloading or using Liasse App, you agree to these
+          Terms of Use. If you do not agree, do not use the application.
+        </p>
+      </section>
 
-      <h2>4. Third-Party Services</h2>
-      <p>Liasse App uses Open Library to provide book discovery functionality. Your use of third-party services may be subject to separate terms and privacy practices.</p>
+      <section>
+        <h2>2. Use of the Application</h2>
+        <p>
+          Liasse App is provided for personal book-tracking and
+          reading-management purposes. You are responsible for
+          the accuracy of information you add and for maintaining
+          access to your device and local data.
+        </p>
+      </section>
 
-      <h2>5. Disclaimer</h2>
-      <p>The application is provided "as is" and "as available," without warranties of any kind. The developer does not guarantee that the application will be uninterrupted, error-free or suitable for every purpose.</p>
+      <section>
+        <h2>3. Intellectual Property</h2>
+        <p>
+          The application and its original content are owned by
+          the developer and are protected by applicable intellectual
+          property laws. Book data and images obtained through
+          third-party services remain subject to their respective
+          rights and terms.
+        </p>
+      </section>
 
-      <h2>6. Limitation of Liability</h2>
-      <p>To the maximum extent permitted by law, the developer will not be liable for indirect, incidental, special or consequential damages arising from your use of or inability to use the application.</p>
+      <section>
+        <h2>4. Third-Party Services</h2>
+        <p>
+          Liasse App uses Open Library to provide book discovery
+          functionality. Your use of third-party services may be
+          subject to separate terms and privacy practices.
+        </p>
+      </section>
 
-      <h2>7. Termination</h2>
-      <p>You may stop using the application at any time. The developer may discontinue or modify the application, subject to applicable law.</p>
+      <section>
+        <h2>5. Disclaimer</h2>
+        <p>
+          The application is provided "as is" and "as available,"
+          without warranties of any kind. The developer does not
+          guarantee that the application will be uninterrupted,
+          error-free or suitable for every purpose.
+        </p>
+      </section>
 
-      <h2>8. Changes to These Terms</h2>
-      <p>These Terms may be updated when application functionality or legal requirements change. The latest version will be available at the published Terms of Use URL.</p>
+      <section>
+        <h2>6. Limitation of Liability</h2>
+        <p>
+          To the maximum extent permitted by law, the developer
+          will not be liable for indirect, incidental, special or
+          consequential damages arising from your use of or
+          inability to use the application.
+        </p>
+      </section>
 
-      <h2>9. Contact</h2>
-      <p>For questions about these Terms, contact:</p>
-      <p><strong>Developer:</strong> [Developer name]<br><strong>Email:</strong> [Contact email]</p>
+      <section>
+        <h2>7. Termination</h2>
+        <p>
+          You may stop using the application at any time. The
+          developer may discontinue or modify the application,
+          subject to applicable law.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Changes to These Terms</h2>
+        <p>
+          These Terms may be updated when application functionality
+          or legal requirements change. The latest version will be
+          available at the published Terms of Use URL.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Contact</h2>
+        <p>For questions about these Terms, contact:</p>
+
+        <div class="contact">
+          <p><strong>Developer:</strong> [Developer name]</p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:[Contact email]">[Contact email]</a>
+          </p>
+        </div>
+      </section>
     </article>
 
     <footer class="footer">
       <span>© 2026 Liasse App. All rights reserved.</span>
-      <span>Legal information</span>
+      <a href="../">Legal information</a>
     </footer>
   </main>
+
+  <script>
+    const progress = document.getElementById("reading-progress");
+
+    function updateProgress() {
+      const scrollable =
+        document.documentElement.scrollHeight - window.innerHeight;
+
+      const percentage = scrollable > 0
+        ? (window.scrollY / scrollable) * 100
+        : 0;
+
+      progress.style.width = `${percentage}%`;
+    }
+
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    window.addEventListener("resize", updateProgress);
+    updateProgress();
+  </script>
 </body>
 </html>
