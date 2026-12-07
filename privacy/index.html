@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,7 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f7f4">
   <meta name="description" content="Privacy Policy for Liasse App.">
+
   <title>Privacy Policy — Liasse App</title>
+
   <style>
     :root {
       color-scheme: light;
@@ -17,58 +20,91 @@
       --accent-light: #edf2ec;
       --border: #e9e8e2;
     }
+
     * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
       min-height: 100vh;
       background: var(--background);
       color: var(--text);
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.7;
+      font-family: Inter, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      line-height: 1.75;
       -webkit-font-smoothing: antialiased;
     }
+
+    a {
+      color: var(--accent);
+      overflow-wrap: anywhere;
+    }
+
     .page {
       width: min(100% - 40px, 760px);
       margin: 0 auto;
-      padding: 72px 0 32px;
+      padding: 56px 0 32px;
     }
+
     .header {
       display: flex;
       align-items: center;
       gap: 12px;
-      margin-bottom: 52px;
+      margin-bottom: 48px;
     }
+
     .logo {
       display: grid;
       place-items: center;
       width: 42px;
       height: 42px;
+      flex: 0 0 auto;
       border-radius: 13px;
       background: var(--accent);
       color: white;
       font-size: 21px;
       font-weight: 700;
-      flex: 0 0 auto;
     }
+
     .brand {
       font-size: 17px;
       font-weight: 650;
-      letter-spacing: -0.4px;
+      letter-spacing: -.4px;
     }
+
     .back {
       margin-left: auto;
-      color: var(--accent);
       font-size: 13px;
       font-weight: 650;
       text-decoration: none;
     }
+
     .back:hover { text-decoration: underline; }
+
+    .progress-track {
+      position: fixed;
+      z-index: 10;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: transparent;
+    }
+
+    .progress {
+      width: 0;
+      height: 100%;
+      background: var(--accent);
+    }
+
     article {
       padding: clamp(24px, 5vw, 48px);
       border: 1px solid var(--border);
       border-radius: 18px;
       background: var(--surface);
     }
+
     .eyebrow {
       margin: 0 0 12px;
       color: var(--accent);
@@ -77,42 +113,98 @@
       letter-spacing: 1.5px;
       text-transform: uppercase;
     }
+
     h1 {
       margin: 0 0 12px;
       font-size: clamp(32px, 6vw, 46px);
       line-height: 1.12;
       letter-spacing: -1.8px;
     }
-    .updated { margin: 0 0 38px; color: var(--muted); }
-    h2 {
-      margin: 38px 0 12px;
-      font-size: 19px;
-      line-height: 1.3;
-      letter-spacing: -0.3px;
+
+    .updated {
+      margin: 0 0 32px;
+      color: var(--muted);
+      font-size: 13px;
     }
+
+    .intro {
+      margin-bottom: 32px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    h2 {
+      margin: 36px 0 10px;
+      font-size: 19px;
+      line-height: 1.35;
+      letter-spacing: -.3px;
+    }
+
     p, li { font-size: 15px; }
+
     p { margin: 10px 0; }
-    ul { margin: 10px 0 16px; padding-left: 22px; }
+
+    ul {
+      margin: 10px 0 16px;
+      padding-left: 22px;
+    }
+
     li { margin: 7px 0; }
-    a { color: var(--accent); overflow-wrap: anywhere; }
+
+    .contact {
+      margin-top: 14px;
+      padding: 18px;
+      border-radius: 12px;
+      background: var(--accent-light);
+    }
+
+    .contact p { margin: 4px 0; }
+
     .footer {
       display: flex;
       justify-content: space-between;
       gap: 16px;
-      margin-top: 76px;
+      margin-top: 48px;
       padding-top: 22px;
       border-top: 1px solid var(--border);
       color: var(--muted);
       font-size: 12px;
     }
+
+    .footer a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .footer a:hover { color: var(--accent); }
+
     @media (max-width: 560px) {
-      .page { width: min(100% - 32px, 760px); padding-top: 36px; }
-      .header { margin-bottom: 36px; }
-      .footer { flex-direction: column; margin-top: 54px; }
+      .page {
+        width: min(100% - 32px, 760px);
+        padding-top: 32px;
+      }
+
+      .header { margin-bottom: 32px; }
+
+      .footer {
+        flex-direction: column;
+        margin-top: 36px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
     }
   </style>
 </head>
+
 <body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress" id="reading-progress"></div>
+  </div>
+
   <main class="page">
     <header class="header">
       <div class="logo" aria-hidden="true">L</div>
@@ -123,78 +215,233 @@
     <article>
       <p class="eyebrow">Legal document</p>
       <h1>Privacy Policy</h1>
-      <p class="updated"><strong>Last updated:</strong> [Publication date]</p>
 
-      <h2>1. Introduction</h2>
-      <p>Welcome to Liasse App.</p>
-      <p>Liasse App is a personal book-tracking application that helps users organize their reading lists, track reading progress, save notes, rate books and discover new books.</p>
-      <p>This Privacy Policy explains how BookCritic processes, stores and protects information when you use the application.</p>
-      <p><strong>Developer:</strong> [Developer name]<br><strong>Contact:</strong> [Contact email]</p>
+      <p class="updated">
+        <strong>Last updated:</strong> [Publication date]
+      </p>
 
-      <h2>2. Information We Process</h2>
-      <p>Depending on the features you use, Liasse App may process the following information:</p>
-      <ul>
-        <li><strong>Book information:</strong> titles, authors, genres, ratings and reading statuses.</li>
-        <li><strong>Reading activity:</strong> current page, total pages, reading dates and progress.</li>
-        <li><strong>Personal notes:</strong> summaries, reviews and notes you create.</li>
-        <li><strong>Book covers:</strong> images you select or capture for your library.</li>
-        <li><strong>Preferences:</strong> application appearance and other settings.</li>
-      </ul>
+      <div class="intro">
+        Your privacy matters. This policy explains what information
+        Liasse App processes, how it is used, where it is stored,
+        and what choices you have regarding your information.
+      </div>
 
-      <h2>3. Local Data Storage</h2>
-      <p>Liasse App is designed primarily as a local-first application.</p>
-      <p>Information you add to your personal library is stored locally on your device using the application's database and file storage.</p>
-      <p>[Confirm whether any data is synchronized or backed up through external services.]</p>
+      <section>
+        <h2>1. Introduction</h2>
+        <p>Welcome to Liasse App.</p>
+        <p>
+          Liasse App is a personal book-tracking application that
+          helps users organize their reading lists, track reading
+          progress, save notes, rate books and discover new books.
+        </p>
+        <p>
+          This Privacy Policy explains how Liasse App processes,
+          stores and protects information when you use the application.
+        </p>
+        <p>
+          <strong>Developer:</strong> [Developer name]<br>
+          <strong>Contact:</strong> [Contact email]
+        </p>
+      </section>
 
-      <h2>4. Third-Party Services</h2>
-      <p>Liasse App integrates with Open Library to provide book discovery and recommendation functionality.</p>
-      <p>When you use these features, relevant search information, such as selected genres or search queries, may be transmitted to Open Library to retrieve book information.</p>
-      <p>Open Library operates independently and has its own privacy practices.</p>
-      <p>Privacy information: <a href="https://openlibrary.org/privacy">https://openlibrary.org/privacy</a></p>
+      <section>
+        <h2>2. Information We Process</h2>
+        <p>
+          Depending on the features you use, Liasse App may process
+          the following information:
+        </p>
+        <ul>
+          <li>
+            <strong>Book information:</strong> titles, authors,
+            genres, ratings and reading statuses.
+          </li>
+          <li>
+            <strong>Reading activity:</strong> current page,
+            total pages, reading dates and progress.
+          </li>
+          <li>
+            <strong>Personal notes:</strong> summaries, reviews
+            and notes you create.
+          </li>
+          <li>
+            <strong>Book covers:</strong> images you select or
+            capture for your library.
+          </li>
+          <li>
+            <strong>Preferences:</strong> application appearance
+            and other settings.
+          </li>
+        </ul>
+      </section>
 
-      <h2>5. How We Use Information</h2>
-      <p>Information processed by Liasse App is used to:</p>
-      <ul>
-        <li>Organize and manage your personal book library.</li>
-        <li>Track your reading progress.</li>
-        <li>Save your notes, ratings and preferences.</li>
-        <li>Provide book discovery and recommendation features.</li>
-        <li>Maintain and improve application functionality.</li>
-      </ul>
+      <section>
+        <h2>3. Local Data Storage</h2>
+        <p>
+          Liasse App is designed primarily as a local-first application.
+        </p>
+        <p>
+          Information you add to your personal library is stored
+          locally on your device using the application's database
+          and file storage.
+        </p>
+        <p>
+          [Confirm whether any data is synchronized or backed up
+          through external services.]
+        </p>
+      </section>
 
-      <h2>6. Data Sharing</h2>
-      <p>[Describe whether any information is shared with third-party services, including information transmitted through Open Library requests and any integrated SDKs.]</p>
-      <p>BookCritic does not sell users' personal information. [Confirm this statement before publication.]</p>
+      <section>
+        <h2>4. Third-Party Services</h2>
+        <p>
+          Liasse App integrates with Open Library to provide book
+          discovery and recommendation functionality.
+        </p>
+        <p>
+          When you use these features, relevant search information,
+          such as selected genres or search queries, may be
+          transmitted to Open Library to retrieve book information.
+        </p>
+        <p>
+          Open Library operates independently and has its own
+          privacy practices.
+        </p>
+        <p>
+          Privacy information:
+          <a href="https://openlibrary.org/privacy"
+             target="_blank" rel="noopener noreferrer">
+            Open Library Privacy Policy
+          </a>
+        </p>
+      </section>
 
-      <h2>7. Data Retention and Deletion</h2>
-      <p>Locally stored information remains on your device until you delete it or remove the application's data.</p>
-      <p>You can manage and delete your books and associated information through the application.</p>
-      <p>[Explain any additional backup, synchronization or third-party retention.]</p>
+      <section>
+        <h2>5. How We Use Information</h2>
+        <p>
+          Information processed by Liasse App is used to:
+        </p>
+        <ul>
+          <li>Organize and manage your personal book library.</li>
+          <li>Track your reading progress.</li>
+          <li>Save your notes, ratings and preferences.</li>
+          <li>Provide book discovery and recommendation features.</li>
+          <li>Maintain and improve application functionality.</li>
+        </ul>
+      </section>
 
-      <h2>8. Data Security</h2>
-      <p>Liasse App uses Android's application storage mechanisms to store locally maintained information.</p>
-      <p>[Describe any additional encryption or security measures actually implemented.]</p>
+      <section>
+        <h2>6. Data Sharing</h2>
+        <p>
+          [Describe whether any information is shared with third-party
+          services, including information transmitted through Open
+          Library requests and any integrated SDKs.]
+        </p>
+        <p>
+          BookCritic does not sell users' personal information.
+          [Confirm this statement before publication.]
+        </p>
+      </section>
 
-      <h2>9. Your Privacy Rights</h2>
-      <p>Depending on your location and applicable privacy laws, you may have rights to access, correct, delete or restrict the processing of your personal information.</p>
-      <p>For privacy-related questions or requests, contact us using the details below.</p>
+      <section>
+        <h2>7. Data Retention and Deletion</h2>
+        <p>
+          Locally stored information remains on your device until
+          you delete it or remove the application's data.
+        </p>
+        <p>
+          You can manage and delete your books and associated
+          information through the application.
+        </p>
+        <p>
+          [Explain any additional backup, synchronization or
+          third-party retention.]
+        </p>
+      </section>
 
-      <h2>10. Children's Privacy</h2>
-      <p>[Describe the intended audience and whether the application is directed at children.]</p>
+      <section>
+        <h2>8. Data Security</h2>
+        <p>
+          Liasse App uses Android's application storage mechanisms
+          to store locally maintained information.
+        </p>
+        <p>
+          [Describe any additional encryption or security measures
+          actually implemented.]
+        </p>
+      </section>
 
-      <h2>11. Changes to This Privacy Policy</h2>
-      <p>We may update this Privacy Policy when application functionality or data practices change.</p>
-      <p>The latest version will always be available at the published Privacy Policy URL.</p>
+      <section>
+        <h2>9. Your Privacy Rights</h2>
+        <p>
+          Depending on your location and applicable privacy laws,
+          you may have rights to access, correct, delete or restrict
+          the processing of your personal information.
+        </p>
+        <p>
+          For privacy-related questions or requests, contact us
+          using the details below.
+        </p>
+      </section>
 
-      <h2>12. Contact</h2>
-      <p>If you have questions about this Privacy Policy or how Liasse App processes information, contact:</p>
-      <p><strong>Developer:</strong> [Developer name]<br><strong>Email:</strong> [Contact email]</p>
+      <section>
+        <h2>10. Children's Privacy</h2>
+        <p>
+          [Describe the intended audience and whether the
+          application is directed at children.]
+        </p>
+      </section>
+
+      <section>
+        <h2>11. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy when application
+          functionality or data practices change.
+        </p>
+        <p>
+          The latest version will always be available at the
+          published Privacy Policy URL.
+        </p>
+      </section>
+
+      <section>
+        <h2>12. Contact</h2>
+        <p>
+          If you have questions about this Privacy Policy or how
+          Liasse App processes information, contact:
+        </p>
+
+        <div class="contact">
+          <p><strong>Developer:</strong> [Developer name]</p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:[Contact email]">[Contact email]</a>
+          </p>
+        </div>
+      </section>
     </article>
 
     <footer class="footer">
       <span>© 2026 Liasse App. All rights reserved.</span>
-      <span>Legal information</span>
+      <a href="../">Legal information</a>
     </footer>
   </main>
+
+  <script>
+    const progress = document.getElementById("reading-progress");
+
+    function updateProgress() {
+      const scrollable =
+        document.documentElement.scrollHeight - window.innerHeight;
+
+      const percentage = scrollable > 0
+        ? (window.scrollY / scrollable) * 100
+        : 0;
+
+      progress.style.width = `${percentage}%`;
+    }
+
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    window.addEventListener("resize", updateProgress);
+    updateProgress();
+  </script>
 </body>
 </html>
