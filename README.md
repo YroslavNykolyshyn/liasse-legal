@@ -13,7 +13,9 @@ The published pages are written in HTML. GitHub Pages can publish this repositor
 
 [![Home page](docs/screenshots/home.png)](docs/demo.mp4)
 
-[Watch the demo video](docs/demo.mp4) (24 seconds): home page, Privacy Policy, Terms of Use, and jumping straight to a section.
+[Watch the demo video](docs/demo.mp4) (45 seconds): home page, app tour, Privacy Policy, Terms of Use, and jumping straight to a section.
+
+![App tour on the home page](docs/screenshots/app-tour.png)
 
 | Privacy Policy | Terms of Use | Dark theme |
 | --- | --- | --- |
@@ -28,3 +30,5 @@ The published pages are written in HTML. GitHub Pages can publish this repositor
 - `index.html`, `privacy/index.html`, `terms/index.html`: page content
 - `assets/style.css`: styles shared by every page, with light and dark colours from the app theme
 - `assets/document.js`: reading progress and current-section highlight
+- `assets/tour.js`: app tour on the home page. Each step's `data-start` is its time in seconds in `assets/app-demo.mp4`
+- `assets/app-demo.mp4`: recording of the Android app with sample books
