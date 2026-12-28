@@ -1,220 +1,37 @@
-
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f7f4">
+  <meta name="theme-color" content="#F8F5EF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16120E" media="(prefers-color-scheme: dark)">
   <meta name="description" content="Privacy Policy for Liasse App.">
 
   <title>Privacy Policy — Liasse App</title>
 
-  <style>
-    :root {
-    color-scheme: light;
-
-    --background: #F8F5EF;
-    --surface: #FFFFFF;
-    --text: #34291F;
-    --muted: #958574;
-    --accent: #73513D;
-    --accent-light: #EFE8DF;
-    --border: #E8DED3;
-    }
-
-    * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: var(--background);
-      color: var(--text);
-      font-family: Inter, -apple-system, BlinkMacSystemFont,
-        "Segoe UI", sans-serif;
-      line-height: 1.75;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a {
-      color: var(--accent);
-      overflow-wrap: anywhere;
-    }
-
-    .page {
-      width: min(100% - 40px, 760px);
-      margin: 0 auto;
-      padding: 56px 0 32px;
-    }
-
-    .header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 48px;
-    }
-
-    .logo {
-      display: grid;
-      place-items: center;
-      width: 42px;
-      height: 42px;
-      flex: 0 0 auto;
-      border-radius: 13px;
-      background: var(--accent);
-      color: white;
-      font-size: 21px;
-      font-weight: 700;
-    }
-
-    .brand {
-      font-size: 17px;
-      font-weight: 650;
-      letter-spacing: -.4px;
-    }
-
-    .back {
-      margin-left: auto;
-      font-size: 13px;
-      font-weight: 650;
-      text-decoration: none;
-    }
-
-    .back:hover { text-decoration: underline; }
-
-    .progress-track {
-      position: fixed;
-      z-index: 10;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 3px;
-      background: transparent;
-    }
-
-    .progress {
-      width: 0;
-      height: 100%;
-      background: var(--accent);
-    }
-
-    article {
-      padding: clamp(24px, 5vw, 48px);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      background: var(--surface);
-    }
-
-    .eyebrow {
-      margin: 0 0 12px;
-      color: var(--accent);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      font-size: clamp(32px, 6vw, 46px);
-      line-height: 1.12;
-      letter-spacing: -1.8px;
-    }
-
-    .updated {
-      margin: 0 0 32px;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .intro {
-      margin-bottom: 32px;
-      padding-bottom: 28px;
-      border-bottom: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    h2 {
-      margin: 36px 0 10px;
-      font-size: 19px;
-      line-height: 1.35;
-      letter-spacing: -.3px;
-    }
-
-    p, li { font-size: 15px; }
-
-    p { margin: 10px 0; }
-
-    ul {
-      margin: 10px 0 16px;
-      padding-left: 22px;
-    }
-
-    li { margin: 7px 0; }
-
-    .contact {
-      margin-top: 14px;
-      padding: 18px;
-      border-radius: 12px;
-      background: var(--accent-light);
-    }
-
-    .contact p { margin: 4px 0; }
-
-    .footer {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      margin-top: 48px;
-      padding-top: 22px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .footer a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .footer a:hover { color: var(--accent); }
-
-    @media (max-width: 560px) {
-      .page {
-        width: min(100% - 32px, 760px);
-        padding-top: 32px;
-      }
-
-      .header { margin-bottom: 32px; }
-
-      .footer {
-        flex-direction: column;
-        margin-top: 36px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-    }
-  </style>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/dm-serif-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/style.css">
 </head>
 
-<body>
-  <div class="progress-track" aria-hidden="true">
-    <div class="progress" id="reading-progress"></div>
-  </div>
+<body class="privacy">
+  <div class="progress" id="reading-progress" aria-hidden="true"></div>
 
-  <main class="page">
-    <header class="header">
-      <div class="logo" aria-hidden="true">L</div>
-      <span class="brand">Liasse App</span>
-      <a class="back" href="../">← All documents</a>
-    </header>
+  <a class="skip" href="#content">Skip to content</a>
 
-    <article>
-      <p class="eyebrow">Legal document</p>
+  <header class="site-header wrap">
+    <a class="brand" href="../">
+      <img src="../assets/icon.svg" alt="" width="40" height="40">
+      Liasse App
+    </a>
+    <nav aria-label="Main">
+      <a href="../privacy/" aria-current="page">Privacy</a>
+      <a href="../terms/">Terms</a>
+    </nav>
+  </header>
+
+  <main class="document wrap" id="content">
+    <header class="document-header">
       <h1>Privacy Policy</h1>
 
       <p class="updated">
@@ -226,8 +43,35 @@
         Liasse App processes, how it is used, where it is stored,
         and what choices you have regarding your information.
       </div>
+    </header>
 
-      <section>
+    <details class="toc" id="toc" open>
+      <summary>On this page</summary>
+      <nav aria-label="On this page">
+        <ol>
+          <li><a href="#introduction">Introduction</a></li>
+          <li><a href="#information">Information We Process</a></li>
+          <li><a href="#storage">Local Data Storage</a></li>
+          <li><a href="#third-party">Third-Party Services</a></li>
+          <li><a href="#use">How We Use Information</a></li>
+          <li><a href="#sharing">Data Sharing</a></li>
+          <li><a href="#retention">Data Retention and Deletion</a></li>
+          <li><a href="#security">Data Security</a></li>
+          <li><a href="#rights">Your Privacy Rights</a></li>
+          <li><a href="#children">Children's Privacy</a></li>
+          <li><a href="#changes">Changes to This Privacy Policy</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+    </details>
+    <script>
+      if (matchMedia("(max-width: 899px)").matches) {
+        document.getElementById("toc").open = false;
+      }
+    </script>
+
+    <article>
+      <section id="introduction">
         <h2>1. Introduction</h2>
         <p>Welcome to Liasse App.</p>
         <p>
@@ -245,7 +89,7 @@
         </p>
       </section>
 
-      <section>
+      <section id="information">
         <h2>2. Information We Process</h2>
         <p>
           Depending on the features you use, Liasse App may process
@@ -275,7 +119,7 @@
         </ul>
       </section>
 
-      <section>
+      <section id="storage">
         <h2>3. Local Data Storage</h2>
         <p>
           Liasse App is designed primarily as a local-first application.
@@ -291,7 +135,7 @@
         </p>
       </section>
 
-      <section>
+      <section id="third-party">
         <h2>4. Third-Party Services</h2>
         <p>
           Liasse App integrates with Open Library to provide book
@@ -315,7 +159,7 @@
         </p>
       </section>
 
-      <section>
+      <section id="use">
         <h2>5. How We Use Information</h2>
         <p>
           Information processed by Liasse App is used to:
@@ -329,7 +173,7 @@
         </ul>
       </section>
 
-      <section>
+      <section id="sharing">
         <h2>6. Data Sharing</h2>
         <p>
           [Describe whether any information is shared with third-party
@@ -342,7 +186,7 @@
         </p>
       </section>
 
-      <section>
+      <section id="retention">
         <h2>7. Data Retention and Deletion</h2>
         <p>
           Locally stored information remains on your device until
@@ -358,7 +202,7 @@
         </p>
       </section>
 
-      <section>
+      <section id="security">
         <h2>8. Data Security</h2>
         <p>
           Liasse App uses Android's application storage mechanisms
@@ -370,7 +214,7 @@
         </p>
       </section>
 
-      <section>
+      <section id="rights">
         <h2>9. Your Privacy Rights</h2>
         <p>
           Depending on your location and applicable privacy laws,
@@ -383,7 +227,7 @@
         </p>
       </section>
 
-      <section>
+      <section id="children">
         <h2>10. Children's Privacy</h2>
         <p>
           [Describe the intended audience and whether the
@@ -391,7 +235,7 @@
         </p>
       </section>
 
-      <section>
+      <section id="changes">
         <h2>11. Changes to This Privacy Policy</h2>
         <p>
           We may update this Privacy Policy when application
@@ -403,7 +247,7 @@
         </p>
       </section>
 
-      <section>
+      <section id="contact">
         <h2>12. Contact</h2>
         <p>
           If you have questions about this Privacy Policy or how
@@ -418,31 +262,24 @@
           </p>
         </div>
       </section>
-    </article>
 
-    <footer class="footer">
-      <span>© 2026 Liasse App. All rights reserved.</span>
-      <a href="../">Legal information</a>
-    </footer>
+      <a class="next" href="../terms/">
+        <span>
+          <strong>Terms of Use</strong>
+          The conditions that apply when you use Liasse App.
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </article>
   </main>
 
-  <script>
-    const progress = document.getElementById("reading-progress");
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Liasse App. All rights reserved.</span>
+      <a href="../">Legal information</a>
+    </div>
+  </footer>
 
-    function updateProgress() {
-      const scrollable =
-        document.documentElement.scrollHeight - window.innerHeight;
-
-      const percentage = scrollable > 0
-        ? (window.scrollY / scrollable) * 100
-        : 0;
-
-      progress.style.width = `${percentage}%`;
-    }
-
-    window.addEventListener("scroll", updateProgress, { passive: true });
-    window.addEventListener("resize", updateProgress);
-    updateProgress();
-  </script>
+  <script src="../assets/document.js"></script>
 </body>
 </html>
