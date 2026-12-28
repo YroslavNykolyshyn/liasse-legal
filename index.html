@@ -67,6 +67,57 @@
       </nav>
     </section>
 
+    <section class="tour" aria-labelledby="tour-title">
+      <div class="wrap">
+        <div class="tour-text">
+          <h2 id="tour-title">See Liasse App in action</h2>
+          <p>
+            Liasse App is your personal reading journal for Android.
+            Pick a step to see it on the phone.
+          </p>
+
+          <ol class="steps">
+            <li>
+              <button type="button" data-start="0" aria-current="true">
+                <strong>Track what you are reading</strong>
+                <span>
+                  Start a reading session, move the slider to your page
+                  and see how many pages you read.
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-start="7.1">
+                <strong>Build your library</strong>
+                <span>
+                  Keep every book you finish, with your ratings
+                  and favorites.
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-start="11.3">
+                <strong>See your reading habit grow</strong>
+                <span>
+                  Reading days fill the calendar, and goals show
+                  how close you are.
+                </span>
+              </button>
+            </li>
+          </ol>
+        </div>
+
+        <div class="phone">
+          <video id="tour-video" width="786" height="1656" muted loop playsinline
+                 preload="metadata" poster="assets/app-demo.jpg"
+                 aria-label="Liasse App demo: a reading session, the library and reading stats">
+            <source src="assets/app-demo.mp4" type="video/mp4">
+          </video>
+          <button type="button" class="play" id="tour-play" hidden>Pause</button>
+        </div>
+      </div>
+    </section>
+
     <section class="topics">
       <div class="wrap">
         <h2>Looking for something specific?</h2>
@@ -102,5 +153,7 @@
       <a href="./">Legal information</a>
     </div>
   </footer>
+
+  <script src="assets/tour.js"></script>
 </body>
 </html>
